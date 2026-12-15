@@ -1,0 +1,8 @@
+---
+title: "ABM exogenous inputs"
+---
+
+Checks and visualizations for the exogenous and special-market inputs
+(cross-border, airport, IE/EI) built for SANDAG ABM.
+
+Code: [SANDAG/abm-exogenous-inputs](https://github.com/SANDAG/abm-exogenous-inputs)

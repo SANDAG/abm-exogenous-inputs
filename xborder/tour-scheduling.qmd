@@ -1,0 +1,72 @@
+---
+title: "Cross-border tour scheduling"
+---
+
+Entry and return time distributions for cross-border tours: the legacy CT-RAMP
+table, the ActivitySim table, and the legacy table expanded to 48 periods the
+way the preprocessor does it.
+
+```{python}
+import os
+import subprocess
+from pathlib import Path
+
+import pandas as pd
+from IPython.display import Markdown
+
+from abm_exogenous_inputs.xborder.tour_scheduling_viz import (
+    read_schedule, expand_ctramp_to_asim, summarize,
+    marginal_figure, duration_figure, heatmap_figure, diff_figure,
+)
+
+abm = Path(os.environ.get("ABM_DIR", r"C:\code\ABM"))
+abm_ref = subprocess.run(
+    ["git", "-C", str(abm), "describe", "--tags", "--always", "--dirty"],
+    capture_output=True, text=True,
+).stdout.strip() or "unknown"
+
+ctramp = read_schedule(abm / "input/xborder/crossBorder_tourEntryAndReturn.csv", "ctramp")
+new2 = read_schedule(abm / "src/asim/configs/crossborder/tour_scheduling_probs_new2.csv", "new2")
+expanded = expand_ctramp_to_asim(ctramp, "ctramp → 48")
+d = pd.concat([ctramp, new2, expanded], ignore_index=True)
+
+Markdown(f"Inputs from the SANDAG ABM repo at `{abm_ref}`.")
+```
+
+## Summary
+
+```{python}
+summarize(d).round(4)
+```
+
+## Entry time
+
+```{python}
+marginal_figure(d, "entry").show()
+```
+
+## Return time
+
+```{python}
+marginal_figure(d, "ret").show()
+```
+
+## Duration
+
+```{python}
+duration_figure(d).show()
+```
+
+## Joint distribution: new2
+
+```{python}
+heatmap_figure(d, "new2", normalize=False).show()
+```
+
+## Difference: new2 vs. expanded legacy
+
+```{python}
+fig, stats = diff_figure(expanded, new2, "ctramp → 48", "new2")
+display(stats)
+fig.show()
+```

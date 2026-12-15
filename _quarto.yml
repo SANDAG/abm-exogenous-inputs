@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - xborder/*.qmd
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+
+website:
+  title: "ABM exogenous inputs"
+  site-url: https://sandag.github.io/abm-exogenous-inputs/
+  repo-url: https://github.com/SANDAG/abm-exogenous-inputs
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Cross-border
+        menu:
+          - href: xborder/tour-scheduling.qmd
+            text: Tour scheduling
+
+format:
+  html:
+    toc: true

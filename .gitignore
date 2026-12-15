@@ -224,3 +224,10 @@ __marimo__/
 
 # generated reports
 outputs/
+
+# Quarto
+_site/
+.quarto/
+
+/.quarto/
+**/*.quarto_ipynb
