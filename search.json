@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "xborder/tour-scheduling.html",
+    "href": "xborder/tour-scheduling.html",
+    "title": "Cross-border tour scheduling",
+    "section": "",
+    "text": "Entry and return time distributions for cross-border tours: the legacy CT-RAMP table, the ActivitySim table, and the legacy table expanded to 48 periods the way the preprocessor does it.\nInputs from the SANDAG ABM repo at v15.5.1-77-g809d95d9."
+  },
+  {
+    "objectID": "xborder/tour-scheduling.html#summary",
+    "href": "xborder/tour-scheduling.html#summary",
+    "title": "Cross-border tour scheduling",
+    "section": "Summary",
+    "text": "Summary\n\n\n\n\n\n\n\n\n\nsource\npurpose\nperiods\nprob_sum\nnonzero_cells\nmass_return_before_entry\nmean_entry\nmean_return\nmean_duration_h\nshare_same_period\nshare_duration_le_2h\nshare_entry_before_6am\nshare_return_after_9pm\n\n\n\n\n0\nctramp\nwork\n40 (CT-RAMP)\n1.0\n228\n0.0\n9:39 AM\n7:26 PM\n9.7748\n0.003\n0.0055\n0.1689\n0.2538\n\n\n1\nctramp\nschool\n40 (CT-RAMP)\n1.0\n228\n0.0\n9:39 AM\n7:25 PM\n9.7709\n0.003\n0.0055\n0.1688\n0.2529\n\n\n2\nctramp\ncargo\n40 (CT-RAMP)\n1.0\n228\n0.0\n9:40 AM\n7:26 PM\n9.7664\n0.003\n0.0055\n0.1680\n0.2537\n\n\n3\nctramp\nshop\n40 (CT-RAMP)\n1.0\n228\n0.0\n9:40 AM\n7:26 PM\n9.7664\n0.003\n0.0055\n0.1680\n0.2537\n\n\n4\nctramp\nvisit\n40 (CT-RAMP)\n1.0\n228\n0.0\n9:40 AM\n7:26 PM\n9.7664\n0.003\n0.0055\n0.1680\n0.2537\n\n\n5\nctramp\nother\n40 (CT-RAMP)\n1.0\n228\n0.0\n9:40 AM\n7:26 PM\n9.7664\n0.003\n0.0055\n0.1680\n0.2537\n\n\n6\nnew2\nwork\n48 (ASim)\n1.0\n247\n0.0\n7:08 AM\n3:28 PM\n8.3417\n0.000\n0.0620\n0.4095\n0.0000\n\n\n7\nnew2\nschool\n48 (ASim)\n1.0\n55\n0.0\n6:26 AM\n1:10 PM\n6.7367\n0.000\n0.0552\n0.4636\n0.0000\n\n\n8\nnew2\nshop\n48 (ASim)\n1.0\n326\n0.0\n8:09 AM\n1:44 PM\n5.5965\n0.000\n0.0744\n0.1510\n0.0000\n\n\n9\nnew2\nvisit\n48 (ASim)\n1.0\n52\n0.0\n7:44 AM\n3:15 PM\n7.5095\n0.000\n0.0561\n0.2264\n0.0000\n\n\n10\nnew2\nother\n48 (ASim)\n1.0\n118\n0.0\n8:25 AM\n1:06 PM\n4.6845\n0.000\n0.2268\n0.1351\n0.0000\n\n\n11\nctramp → 48\nother\n48 (ASim)\n1.0\n290\n0.0\n9:40 AM\n7:18 PM\n9.6297\n0.003\n0.0055\n0.1680\n0.2537\n\n\n12\nctramp → 48\nschool\n48 (ASim)\n1.0\n290\n0.0\n9:39 AM\n7:17 PM\n9.6356\n0.003\n0.0055\n0.1688\n0.2529\n\n\n13\nctramp → 48\nshop\n48 (ASim)\n1.0\n290\n0.0\n9:40 AM\n7:18 PM\n9.6297\n0.003\n0.0055\n0.1680\n0.2537\n\n\n14\nctramp → 48\nvisit\n48 (ASim)\n1.0\n290\n0.0\n9:40 AM\n7:18 PM\n9.6297\n0.003\n0.0055\n0.1680\n0.2537\n\n\n15\nctramp → 48\nwork\n48 (ASim)\n1.0\n290\n0.0\n9:39 AM\n7:18 PM\n9.6378\n0.003\n0.0055\n0.1689\n0.2537"
+  },
+  {
+    "objectID": "xborder/tour-scheduling.html#entry-time",
+    "href": "xborder/tour-scheduling.html#entry-time",
+    "title": "Cross-border tour scheduling",
+    "section": "Entry time",
+    "text": "Entry time"
+  },
+  {
+    "objectID": "xborder/tour-scheduling.html#return-time",
+    "href": "xborder/tour-scheduling.html#return-time",
+    "title": "Cross-border tour scheduling",
+    "section": "Return time",
+    "text": "Return time"
+  },
+  {
+    "objectID": "xborder/tour-scheduling.html#duration",
+    "href": "xborder/tour-scheduling.html#duration",
+    "title": "Cross-border tour scheduling",
+    "section": "Duration",
+    "text": "Duration"
+  },
+  {
+    "objectID": "xborder/tour-scheduling.html#joint-distribution-new2",
+    "href": "xborder/tour-scheduling.html#joint-distribution-new2",
+    "title": "Cross-border tour scheduling",
+    "section": "Joint distribution: new2",
+    "text": "Joint distribution: new2"
+  },
+  {
+    "objectID": "xborder/tour-scheduling.html#difference-new2-vs.-expanded-legacy",
+    "href": "xborder/tour-scheduling.html#difference-new2-vs.-expanded-legacy",
+    "title": "Cross-border tour scheduling",
+    "section": "Difference: new2 vs. expanded legacy",
+    "text": "Difference: new2 vs. expanded legacy\n\n\n\n\n\n\n\n\n\npurpose\ntotal_abs_diff\nhalf_L1 (share of tours moved)\nmax_cell_abs_diff\ncells_changed(&gt;1e-6)\n\n\n\n\n0\nwork\n1.588792\n0.794396\n0.025160\n421.0\n\n\n1\nschool\n1.914404\n0.957202\n0.085583\n325.0\n\n\n2\nshop\n1.661659\n0.830829\n0.028464\n504.0\n\n\n3\nvisit\n1.874229\n0.937115\n0.069694\n323.0\n\n\n4\nother\n1.823353\n0.911677\n0.031862\n383.0"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ABM exogenous inputs",
+    "section": "",
+    "text": "Checks and visualizations for the exogenous and special-market inputs (cross-border, airport, IE/EI) built for SANDAG ABM.\nCode: SANDAG/abm-exogenous-inputs"
+  }
+]
