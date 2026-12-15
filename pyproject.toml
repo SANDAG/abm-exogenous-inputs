@@ -1,0 +1,18 @@
+[project]
+name = "abm-exogenous-inputs"
+version = "0.1.0"
+description = "Builds exogenous and special-market inputs (border, airport, IE/EI) for SANDAG ABM."
+readme = "README.md"
+authors = [
+    { name = "SANDAG" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.12.0"]
+build-backend = "uv_build"
